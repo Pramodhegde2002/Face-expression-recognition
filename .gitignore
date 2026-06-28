@@ -1,0 +1,13 @@
+# Ignore dataset
+data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code and IDE files
+.vscode/
+.idea/
+
+# Ignore virtual environment
+vir_env/
